@@ -1,0 +1,8 @@
+/* Fallback in case the JS can't reach the editor: keep the cursor solid
+   while the editor is focused (unfocused editors still hide it normally). */
+.monaco-editor.focused .cursors-layer > .cursor {
+  visibility: inherit !important;
+  opacity: 1 !important;
+  animation: none !important;
+  transition: none !important;
+}

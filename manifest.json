@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Cursor Blink Eliminator",
+  "version": "1.1.0",
+  "description": "Stops the text cursor from blinking in Monaco code editors on any site.",
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["solid-cursor.js"],
+      "css": ["solid-cursor.css"],
+      "run_at": "document_start",
+      "world": "MAIN",
+      "all_frames": true,
+      "match_origin_as_fallback": true
+    }
+  ]
+}
